@@ -1,0 +1,22 @@
+
+{
+  "name": "bt03-access-monitor",
+  "version": "1.0.0",
+  "description": "He thong giam sat truy cap su dung Express Framework",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "middleware",
+    "access-monitor"
+  ],
+  "author": "Vo Duy Anh",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
