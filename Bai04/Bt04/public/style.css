@@ -1,0 +1,302 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@400;500;700&display=swap');
+
+:root {
+    --bg: #10131c;
+    --panel: #1b2030;
+    --panel-light: #252c40;
+    --yellow: #ffd447;
+    --green: #72e59a;
+    --red: #ff7272;
+    --text: #f1f1f1;
+    --muted: #9ba5bd;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    background-color: var(--bg);
+    background-image: radial-gradient(#30384d 1px, transparent 1px);
+    background-size: 20px 20px;
+    font-family: 'Roboto Mono', monospace;
+}
+
+.page {
+    width: min(760px, 92%);
+    margin: 0 auto;
+    padding: 38px 0;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pixel-logo {
+    display: inline-block;
+    padding: 13px 18px;
+    margin-bottom: 18px;
+    color: #111;
+    background: var(--yellow);
+    border: 4px solid #fff0a4;
+    box-shadow: 5px 5px 0 #856c22;
+    font: 12px 'Press Start 2P', monospace;
+}
+
+.tagline, .subtitle {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.header h1 {
+    color: var(--yellow);
+    font: clamp(18px, 4vw, 27px) 'Press Start 2P', monospace;
+    line-height: 1.7;
+    text-shadow: 4px 4px 0 #725a18;
+}
+
+.container {
+    display: grid;
+    gap: 22px;
+}
+
+.panel, .result-panel, .hint {
+    padding: 25px;
+    background: var(--panel);
+    border: 4px solid #414b68;
+    box-shadow: 7px 7px 0 #080a10;
+}
+
+.panel-heading, .result-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: var(--yellow);
+}
+
+.panel-heading h2, .result-heading h2 {
+    margin: 0;
+    font: 11px 'Press Start 2P', monospace;
+    line-height: 1.8;
+}
+
+.icon {
+    color: var(--green);
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+.field label, .label, .rank span {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    color: var(--text);
+    background: #101522;
+    border: 3px solid #414b68;
+    outline: none;
+    font: 14px 'Roboto Mono', monospace;
+}
+
+input:focus {
+    border-color: var(--yellow);
+    box-shadow: 3px 3px 0 #856c22;
+}
+
+input::placeholder {
+    color: #667087;
+}
+
+.score-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+}
+
+.weight {
+    display: block;
+    margin-top: 8px;
+    color: var(--yellow);
+    font-size: 10px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 17px;
+    color: #161616;
+    background: var(--yellow);
+    border: 0;
+    box-shadow: 5px 5px 0 #8c7020;
+    cursor: pointer;
+    font: 11px 'Press Start 2P', monospace;
+    line-height: 1.8;
+}
+
+.submit-btn:hover {
+    background: #ffe68b;
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0 #8c7020;
+}
+
+.alert {
+    margin-top: 20px;
+    padding: 14px;
+    border: 2px solid;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.error {
+    color: var(--red);
+    border-color: var(--red);
+    background: #351d29;
+}
+
+.result-heading {
+    justify-content: center;
+    text-align: center;
+}
+
+.student-name {
+    text-align: center;
+    color: var(--muted);
+    font-weight: 700;
+}
+
+.score-result {
+    margin: 22px 0;
+    padding: 25px;
+    text-align: center;
+    background: #101522;
+    border: 3px dashed var(--yellow);
+}
+
+.score-result strong {
+    display: block;
+    margin: 12px 0;
+    color: var(--green);
+    font: 42px 'Press Start 2P', monospace;
+}
+
+.out-of {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.rank {
+    padding: 17px;
+    text-align: center;
+    border: 3px solid;
+}
+
+.rank strong {
+    display: block;
+    margin-top: 10px;
+    font: 15px 'Press Start 2P', monospace;
+    line-height: 1.8;
+}
+
+.rank-good {
+    color: var(--green);
+    border-color: var(--green);
+    background: #142d27;
+}
+
+.rank-normal {
+    color: var(--yellow);
+    border-color: var(--yellow);
+    background: #302b19;
+}
+
+.rank-low {
+    color: var(--red);
+    border-color: var(--red);
+    background: #351d29;
+}
+
+.breakdown {
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 2px dashed #414b68;
+}
+
+.breakdown > p {
+    color: var(--yellow);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.breakdown-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+    color: var(--muted);
+    border-bottom: 1px solid #30384d;
+    font-size: 12px;
+}
+
+.breakdown-row strong {
+    color: var(--text);
+}
+
+.hint {
+    text-align: center;
+    color: var(--muted);
+}
+
+.pixel-star {
+    color: var(--yellow);
+    font-size: 24px;
+    letter-spacing: 8px;
+}
+
+.hint p {
+    font: 10px 'Press Start 2P', monospace;
+    line-height: 2;
+}
+
+.hint small {
+    font-size: 10px;
+}
+
+.footer {
+    margin-top: 35px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 2;
+}
+
+@media (max-width: 560px) {
+    .score-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .panel, .result-panel, .hint {
+        padding: 18px;
+    }
+
+    .header h1 {
+        font-size: 17px;
+    }
+
+    .score-result strong {
+        font-size: 30px;
+    }
+}

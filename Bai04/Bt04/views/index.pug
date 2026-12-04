@@ -1,0 +1,77 @@
+
+doctype html
+html(lang="vi")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title
+    link(rel="stylesheet" href="/style.css")
+  body
+    .page
+      header.header
+        .pixel-logo GPA
+        p.tagline STUDENT SCORE SYSTEM
+        h1 TINH DIEM HOC TAP
+        p.subtitle BAI 04 // EXPRESS FRAMEWORK
+      main.container
+        section.panel
+          .panel-heading
+            span.icon &#9632;
+            h2 NHAP THONG TIN
+          form(action="/calculate" method="POST")
+            .field
+              label(for="hoTen") HO VA TEN SINH VIEN
+              input#hoTen(type="text" name="hoTen" placeholder="Nhap ho ten..." value=form.hoTen required)
+            .score-grid
+              .field
+                label(for="diemThuongXuyen") DIEM THUONG XUYEN
+                input#diemThuongXuyen(type="number" name="diemThuongXuyen" min="0" max="10" step="0.1" placeholder="0 - 10" value=form.diemThuongXuyen required)
+                small.weight WEIGHT: 20%
+              .field
+                label(for="diemGiuaKy") DIEM GIUA KY
+                input#diemGiuaKy(type="number" name="diemGiuaKy" min="0" max="10" step="0.1" placeholder="0 - 10" value=form.diemGiuaKy required)
+                small.weight WEIGHT: 30%
+              .field
+                label(for="diemCuoiKy") DIEM CUOI KY
+                input#diemCuoiKy(type="number" name="diemCuoiKy" min="0" max="10" step="0.1" placeholder="0 - 10" value=form.diemCuoiKy required)
+                small.weight WEIGHT: 50%
+            button.submit-btn(type="submit")
+              span &#9658;
+              |  TINH DIEM NGAY
+          if error
+            .alert.error
+              span !
+              |  #{error}
+        if result
+          section.result-panel
+            .result-heading
+              span &#9733;
+              h2 KET QUA HOC TAP
+              span &#9733;
+            p.student-name= result.hoTen
+            .score-result
+              span.label DIEM TRUNG BINH
+              strong= result.diemTB
+              span.out-of / 10.00
+            .rank(class=result.xepLoai === 'Giỏi' ? 'rank-good' : result.xepLoai === 'Khá' ? 'rank-normal' : 'rank-low')
+              span XEP LOAI
+              strong= result.xepLoai.toUpperCase()
+            .breakdown
+              p CHI TIET DIEM
+              .breakdown-row
+                span Thuong xuyen (20%)
+                strong= result.diemThuongXuyen
+              .breakdown-row
+                span Giua ky (30%)
+                strong= result.diemGiuaKy
+              .breakdown-row
+                span Cuoi ky (50%)
+                strong= result.diemCuoiKy
+        else
+          section.hint
+            span.pixel-star &#9733; &#9733; &#9733;
+            p NHAP DIEM VA BAM TINH DIEM
+            small HE THONG SE TU DONG XEP LOAI
+      footer.footer
+        p PIXEL GPA SYSTEM
+        small DESIGNED WITH EXPRESS + PUG
