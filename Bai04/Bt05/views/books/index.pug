@@ -1,0 +1,70 @@
+
+extends ../layouts/main
+
+block content
+  .page-heading
+    .heading-text
+      span.eyebrow LIBRARY MANAGEMENT SYSTEM
+      h1 QUẢN LÝ THƯ VIỆN
+      p Quản lý kho sách của bạn một cách đơn giản và hiệu quả.
+    a.btn.btn-primary(href="/books/new") + THÊM SÁCH
+
+  .stats-grid
+    .stat-card
+      span.stat-label TỔNG ĐẦU SÁCH
+      strong.stat-number= books.length
+      span.stat-icon 📚
+    .stat-card
+      span.stat-label TỔNG SỐ LƯỢNG
+      strong.stat-number= books.reduce((sum, book) => sum + book.quantity, 0)
+      span.stat-icon 📦
+    .stat-card
+      span.stat-label THỂ LOẠI
+      strong.stat-number= [...new Set(books.map(book => book.category))].length
+      span.stat-icon 🗂️
+
+  section.panel
+    .panel-header
+      h2 DANH SÁCH SÁCH
+      span.badge= `${books.length} KẾT QUẢ`
+
+    form.search-form(action="/books" method="GET")
+      input(type="text" name="keyword" placeholder="Tìm theo mã, tên sách, tác giả..." value=keyword)
+      button.btn.btn-primary(type="submit") TÌM KIẾM
+      if keyword
+        a.btn.btn-secondary(href="/books") XÓA LỌC
+
+    if books.length
+      .table-wrapper
+        table
+          thead
+            tr
+              th MÃ SÁCH
+              th TÊN SÁCH
+              th TÁC GIẢ
+              th THỂ LOẠI
+              th NĂM
+              th SỐ LƯỢNG
+              th THAO TÁC
+          tbody
+            each book in books
+              tr
+                td.code= book.id
+                td
+                  a.book-title(href=`/books/${encodeURIComponent(book.id)}`)= book.title
+                td= book.author
+                td
+                  span.category= book.category
+                td= book.year
+                td
+                  span.quantity= book.quantity
+                td.actions
+                  a.action-link(href=`/books/${encodeURIComponent(book.id)}`) XEM
+                  a.action-link(href=`/books/${encodeURIComponent(book.id)}/edit`) SỬA
+                  form.inline-form(action=`/books/${encodeURIComponent(book.id)}?_method=DELETE` method="POST" onsubmit="return confirm('Bạn có chắc muốn xóa sách này?')")
+                    button.action-link.danger(type="submit") XÓA
+    else
+      .empty-state
+        span 📭
+        h3 KHÔNG TÌM THẤY SÁCH
+        p Thử từ khóa khác hoặc thêm sách mới.

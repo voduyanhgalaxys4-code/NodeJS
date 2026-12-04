@@ -1,0 +1,37 @@
+
+extends ../layouts/main
+
+block content
+  .page-heading
+    .heading-text
+      span.eyebrow BOOK INFORMATION
+      h1 CHI TIẾT SÁCH
+      p Thông tin đầy đủ về đầu sách trong thư viện.
+
+  section.panel.detail-panel
+    .detail-top
+      span.book-cover 📖
+      .detail-title
+        span.category= book.category
+        h2= book.title
+        p MÃ SÁCH: #{book.id}
+
+    .detail-grid
+      .detail-item
+        span.detail-label TÁC GIẢ
+        strong= book.author
+      .detail-item
+        span.detail-label THỂ LOẠI
+        strong= book.category
+      .detail-item
+        span.detail-label NĂM XUẤT BẢN
+        strong= book.year
+      .detail-item
+        span.detail-label SỐ LƯỢNG
+        strong= book.quantity
+
+    .detail-actions
+      a.btn.btn-secondary(href="/books") ← QUAY LẠI
+      a.btn.btn-primary(href=`/books/${encodeURIComponent(book.id)}/edit`) CHỈNH SỬA
+      form.inline-form(action=`/books/${encodeURIComponent(book.id)}?_method=DELETE` method="POST" onsubmit="return confirm('Bạn có chắc muốn xóa sách này?')")
+        button.btn.btn-danger(type="submit") XÓA SÁCH
