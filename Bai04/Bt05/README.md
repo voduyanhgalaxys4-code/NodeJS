@@ -60,4 +60,4 @@ Sử dụng Render để triển khai ứng dụng Express trên dịch vụ Web
 
 ### 3. Đường link ứng dụng đã triển khai thành công
 
-**URL:** Cập nhật đường link Render sau khi triển khai thành công.
+**URL:** https://bai04-bt05.onrender.com/books
