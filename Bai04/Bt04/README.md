@@ -50,4 +50,4 @@ http://localhost:3000
 
 ### 2. Đường link ứng dụng đã triển khai
 
-**URL:** CẬP NHẬT ĐƯỜNG LINK RENDER SAU KHI DEPLOY THÀNH CÔNG.
+**URL:** https://bai04-bt04.onrender.com/
