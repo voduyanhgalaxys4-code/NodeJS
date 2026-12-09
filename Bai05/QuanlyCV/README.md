@@ -1,5 +1,3 @@
-# QUANLYCV – RESTful API QUẢN LÝ CÔNG VIỆC
-
 ## 1. Thực hiện trên máy cá nhân (Localhost)
 
 ### 1.1. Các lệnh thực hiện
@@ -46,49 +44,45 @@ http://localhost:3000/api/tasks
 
 ### 1.3. Hình ảnh thực hiện và kết quả
 
-**Ảnh 1:** Khởi tạo dự án và cài đặt thư viện.
+Các hình ảnh kiểm thử được lưu trong thư mục `images`.
 
-**Ảnh 2:** Chạy ứng dụng trên máy cá nhân.
-
-**Ảnh 3:** Kiểm thử API GET.
-
-**Ảnh 4:** Kiểm thử API POST.
-
-**Ảnh 5:** Kiểm thử API PUT.
-
-**Ảnh 6:** Kiểm thử API DELETE.
-
-**Ảnh 7:** Kiểm thử chức năng lọc công việc.
-
-**Ảnh 8:** Kiểm thử dữ liệu không hợp lệ và kết quả xử lý lỗi.
-
-**Ảnh 9:** Kết quả cuối cùng trên localhost.
+- Ảnh 01–02: Chạy ứng dụng trên máy cá nhân.
+- Ảnh 03: Kiểm thử API GET.
+- Ảnh 04: Kiểm thử API POST.
+- Ảnh 05: Kiểm thử API GET theo ID.
+- Ảnh 06: Kiểm thử API PUT.
+- Ảnh 07: Kiểm tra công việc sau khi cập nhật.
+- Ảnh 08–09: Kiểm thử chức năng lọc công việc.
+- Ảnh 10–11: Kiểm thử API DELETE và kết quả sau khi xóa.
+- Ảnh 12–16: Kiểm thử dữ liệu không hợp lệ và xử lý lỗi.
+- Ảnh 17: Kết quả cuối cùng trên localhost.
 
 ## 2. Triển khai ứng dụng trên Free Host
 
 ### 2.1. Các bước triển khai
 
-- Lựa chọn dịch vụ Free Host hỗ trợ triển khai ứng dụng Node.js.
-- Đưa mã nguồn dự án lên dịch vụ triển khai.
-- Cấu hình lệnh cài đặt và lệnh khởi chạy ứng dụng.
-- Cấu hình biến môi trường và kết nối MongoDB.
-- Tiến hành triển khai ứng dụng.
+- Lựa chọn dịch vụ Render hỗ trợ triển khai ứng dụng Node.js.
+- Đưa mã nguồn dự án lên GitHub.
+- Kết nối repository GitHub với Render.
+- Cấu hình thư mục dự án, lệnh cài đặt và lệnh khởi chạy ứng dụng.
+- Cấu hình biến môi trường `MONGODB_URI` để kết nối MongoDB Atlas.
+- Tiến hành triển khai ứng dụng trên Render.
 - Kiểm tra các API sau khi triển khai thành công.
 
 ### 2.2. Hình ảnh triển khai
 
-**Ảnh 10:** Cấu hình dự án trên Free Host.
+Các hình ảnh triển khai được lưu trong thư mục `images`.
 
-**Ảnh 11:** Quá trình triển khai ứng dụng.
-
-**Ảnh 12:** Kết quả triển khai thành công.
+- Ảnh 18: Cấu hình dự án trên Render.
+- Ảnh 19: Quá trình triển khai ứng dụng trên Render.
+- Ảnh 20: Kết quả kiểm thử API sau khi triển khai thành công.
 
 ### 2.3. Đường link ứng dụng
 
-**Link ứng dụng đã triển khai:** 
+**Link ứng dụng đã triển khai:**
 
-[Điền đường link ứng dụng sau khi triển khai thành công]
+https://quanlycv-api.onrender.com/
 
-**Link API:** 
+**Link API:**
 
-[Điền đường link API sau khi triển khai thành công]
+https://quanlycv-api.onrender.com/api/tasks
