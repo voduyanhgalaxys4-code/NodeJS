@@ -44,18 +44,73 @@ http://localhost:3000/api/tasks
 
 ### 1.3. Hình ảnh thực hiện và kết quả
 
-Các hình ảnh kiểm thử được lưu trong thư mục `images`.
+**Ảnh 01: Khởi tạo dự án và cài đặt thư viện**
 
-- Ảnh 01–02: Chạy ứng dụng trên máy cá nhân.
-- Ảnh 03: Kiểm thử API GET.
-- Ảnh 04: Kiểm thử API POST.
-- Ảnh 05: Kiểm thử API GET theo ID.
-- Ảnh 06: Kiểm thử API PUT.
-- Ảnh 07: Kiểm tra công việc sau khi cập nhật.
-- Ảnh 08–09: Kiểm thử chức năng lọc công việc.
-- Ảnh 10–11: Kiểm thử API DELETE và kết quả sau khi xóa.
-- Ảnh 12–16: Kiểm thử dữ liệu không hợp lệ và xử lý lỗi.
-- Ảnh 17: Kết quả cuối cùng trên localhost.
+![Ảnh 01](images/01-Server-Localhost.png)
+
+**Ảnh 02: Chạy ứng dụng trên máy cá nhân**
+
+![Ảnh 02](images/02-Server-Localhost.png)
+
+**Ảnh 03: Kiểm thử API GET – Lấy danh sách công việc**
+
+![Ảnh 03](images/03-GET-Tasks.png)
+
+**Ảnh 04: Kiểm thử API POST – Thêm công việc**
+
+![Ảnh 04](images/04-POST-Create-Task.png)
+
+**Ảnh 05: Kiểm thử API GET theo ID**
+
+![Ảnh 05](images/05-GET-Task-By-ID.png)
+
+**Ảnh 06: Kiểm thử API PUT – Cập nhật công việc**
+
+![Ảnh 06](images/06-PUT-Update-Task.png)
+
+**Ảnh 07: Kiểm tra công việc sau khi cập nhật**
+
+![Ảnh 07](images/07-GET-Updated-Task.png)
+
+**Ảnh 08: Lọc công việc theo trạng thái**
+
+![Ảnh 08](images/08-GET-Filter-Status.png)
+
+**Ảnh 09: Lọc công việc theo mức độ ưu tiên**
+
+![Ảnh 09](images/09-GET-Filter-Priority.png)
+
+**Ảnh 10: Kiểm thử API DELETE – Xóa công việc**
+
+![Ảnh 10](images/10-DELETE-Task.png)
+
+**Ảnh 11: Kiểm tra danh sách sau khi xóa**
+
+![Ảnh 11](images/11-GET-After-Delete.png)
+
+**Ảnh 12: Kiểm tra trường dữ liệu bắt buộc**
+
+![Ảnh 12](images/12-POST-Missing-Field.png)
+
+**Ảnh 13: Kiểm tra mức độ ưu tiên không hợp lệ**
+
+![Ảnh 13](images/13-POST-Invalid-Priority.png)
+
+**Ảnh 14: Kiểm tra trạng thái không hợp lệ**
+
+![Ảnh 14](images/14-POST-Invalid-Status.png)
+
+**Ảnh 15: Kiểm tra ID không hợp lệ**
+
+![Ảnh 15](images/15-GET-Invalid-ID.png)
+
+**Ảnh 16: Kiểm tra ID không tồn tại**
+
+![Ảnh 16](images/16-GET-Task-Not-Found.png)
+
+**Ảnh 17: Kết quả cuối cùng trên localhost**
+
+![Ảnh 17](images/17-Final-Localhost.png)
 
 ## 2. Triển khai ứng dụng trên Free Host
 
@@ -71,11 +126,17 @@ Các hình ảnh kiểm thử được lưu trong thư mục `images`.
 
 ### 2.2. Hình ảnh triển khai
 
-Các hình ảnh triển khai được lưu trong thư mục `images`.
+**Ảnh 18: Cấu hình dự án trên Render**
 
-- Ảnh 18: Cấu hình dự án trên Render.
-- Ảnh 19: Quá trình triển khai ứng dụng trên Render.
-- Ảnh 20: Kết quả kiểm thử API sau khi triển khai thành công.
+![Ảnh 18](images/18-Render-Configuration.png)
+
+**Ảnh 19: Triển khai ứng dụng thành công trên Render**
+
+![Ảnh 19](images/19-Render-Deployment.png)
+
+**Ảnh 20: Kiểm thử API sau khi triển khai**
+
+![Ảnh 20](images/20-Render-API-Result.png)
 
 ### 2.3. Đường link ứng dụng
 
